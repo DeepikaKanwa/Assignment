@@ -1,0 +1,36 @@
+{
+  "siteKitty": 10000,
+  "salesAgents": [
+    {
+      "id": "A1",
+      "performanceScore": 90,
+      "seniorityMonths": 18,
+      "targetAchievedPercent": 85,
+      "activeClients": 12
+    },
+    {
+      "id": "A2",
+      "performanceScore": 70,
+      "seniorityMonths": 6,
+      "targetAchievedPercent": 60,
+      "activeClients": 8
+    },
+    {
+      "id": "A3",
+      "performanceScore": 1,
+      "seniorityMonths": 1,
+      "targetAchievedPercent": 1,
+      "activeClients": 1
+    }
+  ],
+  "config": {
+    "min_discount": 1000,
+    "max_discount": 7000,
+    "weights": {
+      "performanceScore": 0.3,
+      "seniorityMonths": 0.2,
+      "targetAchievedPercent": 0.3,
+      "activeClients": 0.2
+    }
+  }
+}
